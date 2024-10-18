@@ -1,0 +1,7 @@
+{
+    "greeting": "Bonjour, bienvenue !",
+    "description": {
+        "line1": "TESTING i18n dans le projet de démonstration <1>{{NextVersion}}</1>",
+        "line2": "Ceci est le projet de démonstration"
+    }
+}
